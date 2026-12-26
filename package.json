@@ -14,7 +14,8 @@
     "start:dev": "nest start --watch --no-shell",
     "start:debug": "nest start --debug --watch",
     "start:prod": "node dist/src/main.js",
-    "lint": "eslint \"src/**/*.ts\" prisma.config.ts --fix"
+    "lint": "eslint \"src/**/*.ts\" prisma.config.ts --fix",
+    "test": "npm run build && node --test tests/user.spec.mjs"
   },
   "dependencies": {
     "@apollo/server": "^5.5.3",
